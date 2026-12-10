@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "section": "listening",
+  "tests": [
+    {
+      "id": "listening-science-workshop-01",
+      "title": "A weekend of discovery",
+      "description": "Прослушайте сообщение координатора и заполните заметки о научной мастерской.",
+      "level": "B1",
+      "category": "Science",
+      "tags": ["Science", "Education", "Notes"],
+      "durationMinutes": 12,
+      "questionTypes": ["mcq", "gap", "tfng"],
+      "instructions": "Listen to the coordinator's message. Choose the correct options and complete each note with ONE WORD or A NUMBER. You may replay the recording. The transcript is available after you finish.",
+      "audioLang": "en-GB",
+      "transcript": "Hello, and thank you for booking a place at our weekend science workshop. My name is Clara, and I will be your coordinator. I am calling with a few changes to the original information. The workshop is still on Saturday, but it will now begin at ten thirty, not ten o'clock. Please arrive fifteen minutes early so that we can check your booking. We have moved from the main school building to the community centre on Station Road. You will find the entrance next to the small garden. The morning session is about designing simple water filters. You will work in pairs, and we will provide all the equipment. You do not need to bring a laptop. However, please bring a notebook to record your observations. Lunch is included in your booking, but let us know by Thursday if you need a vegetarian meal or have a food allergy. In the afternoon, each pair will explain its design to the group. There will be no written test. We want you to discuss what worked and what you would change. The whole workshop costs twelve pounds, including lunch and materials. If you have already paid, there is nothing else to pay. The afternoon session ends at four, and parents can collect younger participants from the same entrance. If you cannot attend, please email us by Friday morning so that we can offer your place to someone on the waiting list. We look forward to seeing you.",
+      "questions": [
+        {
+          "id": "science-q1",
+          "type": "mcq",
+          "prompt": "Where will the workshop take place?",
+          "options": [
+            {"id": "a", "label": "In the main school building"},
+            {"id": "b", "label": "At the community centre"},
+            {"id": "c", "label": "At the railway station"}
+          ],
+          "answers": ["b"],
+          "points": 1,
+          "hint": "Слушайте изменение после We have moved from…",
+          "explanation": "Координатор сообщает о переносе из главного здания школы в community centre на Station Road."
+        },
+        {
+          "id": "science-q2",
+          "type": "gap",
+          "prompt": "New starting time: ______ a.m. (use numbers)",
+          "answers": ["10:30", "10.30", "1030"],
+          "points": 1,
+          "hint": "Первое названное время — новое; ten o'clock относится к старому расписанию.",
+          "explanation": "Новое время начала — 10:30. Вариант 10:00 специально упоминается как прежнее время. Приходить просят на пятнадцать минут раньше."
+        },
+        {
+          "id": "science-q3",
+          "type": "gap",
+          "prompt": "Participants should bring a ______ for their observations.",
+          "answers": ["notebook"],
+          "points": 1,
+          "hint": "После упоминания ненужного ноутбука звучит However, please bring…",
+          "explanation": "Нужно принести notebook, то есть блокнот для наблюдений. Laptop приносить не требуется."
+        },
+        {
+          "id": "science-q4",
+          "type": "mcq",
+          "prompt": "What will participants do in the afternoon?",
+          "options": [
+            {"id": "a", "label": "Take a written examination"},
+            {"id": "b", "label": "Visit a water treatment factory"},
+            {"id": "c", "label": "Present and discuss their designs"}
+          ],
+          "answers": ["c"],
+          "points": 1,
+          "hint": "Ищите действие после In the afternoon, each pair…",
+          "explanation": "После обеда каждая пара объясняет свой проект группе и обсуждает, что получилось и что можно изменить. Письменного теста не будет."
+        },
+        {
+          "id": "science-q5",
+          "type": "gap",
+          "prompt": "Total price, including lunch and materials: £______.",
+          "answers": ["12", "twelve"],
+          "points": 1,
+          "hint": "Не путайте время окончания занятия с ценой. Цена звучит перед including lunch and materials.",
+          "explanation": "Полная стоимость — twelve pounds, то есть £12. Материалы и обед включены."
+        },
+        {
+          "id": "science-q6",
+          "type": "tfng",
+          "prompt": "Participants need to pay an extra fee for lunch.",
+          "answers": ["false"],
+          "points": 1,
+          "hint": "Обратите внимание на слово included.",
+          "explanation": "Неверно: обед включён в стоимость бронирования. Для уже оплативших участников дополнительных платежей нет."
+        }
+      ]
+    },
+    {
+      "id": "listening-learning-hub-map-02",
+      "title": "Find your way around the hub",
+      "description": "Прослушайте приветствие администратора и обозначьте помещения на плане учебного центра.",
+      "level": "B2",
+      "category": "Maps & Diagrams",
+      "tags": ["Maps & Diagrams", "Education", "Directions"],
+      "durationMinutes": 15,
+      "questionTypes": ["matching", "gap"],
+      "instructions": "Look at the plan. North is at the top. The entrance is below the middle of the bottom row. Match each room to a letter A–F, then complete two notes. For each note, use ONE WORD or A NUMBER.",
+      "audioLang": "en-GB",
+      "map": {
+        "title": "Learning Hub · ground floor",
+        "description": "A rectangular floor plan with north at the top. The top row, from west to east, contains locations A, B and C. The bottom row contains D, E and F. A central corridor separates the two rows. The main entrance is on the south side, directly below E. All directions are given while facing north from the entrance.",
+        "columns": 3,
+        "locations": [
+          {"label": "A", "x": 0, "y": 0, "name": "Location A"},
+          {"label": "B", "x": 1, "y": 0, "name": "Location B"},
+          {"label": "C", "x": 2, "y": 0, "name": "Location C"},
+          {"label": "D", "x": 0, "y": 1, "name": "Location D"},
+          {"label": "E", "x": 1, "y": 1, "name": "Location E"},
+          {"label": "F", "x": 2, "y": 1, "name": "Location F"}
+        ]
+      },
+      "transcript": "Welcome to the Learning Hub. Before your course begins, I would like to explain the ground floor plan. Imagine that you are standing at the main entrance, facing north. There are six main rooms, arranged in two rows of three, with a corridor between the rows. Reception is directly in front of the entrance, in the centre of the lower row. The room to your left, in the south-west corner, is the equipment store. Please ask a member of staff before borrowing anything from it. On the opposite side of reception, in the south-east corner, is the quiet study room. This is the best place for individual reading or revision, and phones should be silent there. Now look at the upper row. The workshop is in the middle, directly north of reception. To the left of the workshop, in the north-west corner, is the reading room. It has books that you can borrow, as well as newspapers and language magazines. The café is on the other side of the workshop, in the north-east corner. Please keep food and drinks in the café. Today's welcome talk starts at eleven fifteen in the workshop. You do not need to book a place for that. If you want to borrow books from the reading room, bring your membership card to reception. Students who have not received a card yet should ask for a temporary one. The café closes at three, but the reading room and the quiet study room remain open until six. We hope you enjoy your time here.",
+      "questions": [
+        {
+          "id": "hub-q1",
+          "type": "matching",
+          "prompt": "Which letter marks the reading room?",
+          "options": [{"id": "A", "label": "A"}, {"id": "B", "label": "B"}, {"id": "C", "label": "C"}, {"id": "D", "label": "D"}, {"id": "E", "label": "E"}, {"id": "F", "label": "F"}],
+          "answers": ["A"],
+          "points": 1,
+          "hint": "Reading room и quiet study room — разные помещения. Для reading room слушайте north-west.",
+          "explanation": "Reading room находится слева от мастерской, в северо-западном углу: на плане это A."
+        },
+        {
+          "id": "hub-q2",
+          "type": "matching",
+          "prompt": "Which letter marks the workshop?",
+          "options": [{"id": "A", "label": "A"}, {"id": "B", "label": "B"}, {"id": "C", "label": "C"}, {"id": "D", "label": "D"}, {"id": "E", "label": "E"}, {"id": "F", "label": "F"}],
+          "answers": ["B"],
+          "points": 1,
+          "hint": "Мастерская прямо к северу от стойки регистрации, в центре верхнего ряда.",
+          "explanation": "Workshop находится в середине верхнего ряда, непосредственно к северу от reception. Это B."
+        },
+        {
+          "id": "hub-q3",
+          "type": "matching",
+          "prompt": "Which letter marks the café?",
+          "options": [{"id": "A", "label": "A"}, {"id": "B", "label": "B"}, {"id": "C", "label": "C"}, {"id": "D", "label": "D"}, {"id": "E", "label": "E"}, {"id": "F", "label": "F"}],
+          "answers": ["C"],
+          "points": 1,
+          "hint": "Северо-восток — верхний правый угол плана.",
+          "explanation": "Café находится справа от мастерской, в северо-восточном углу. На плане это C."
+        },
+        {
+          "id": "hub-q4",
+          "type": "matching",
+          "prompt": "Which letter marks the quiet study room?",
+          "options": [{"id": "A", "label": "A"}, {"id": "B", "label": "B"}, {"id": "C", "label": "C"}, {"id": "D", "label": "D"}, {"id": "E", "label": "E"}, {"id": "F", "label": "F"}],
+          "answers": ["F"],
+          "points": 1,
+          "hint": "Ищите помещение справа от reception, в нижнем ряду.",
+          "explanation": "Quiet study room находится в юго-восточном углу, справа от reception. Это F."
+        },
+        {
+          "id": "hub-q5",
+          "type": "gap",
+          "prompt": "The welcome talk starts at ______ a.m. (use numbers)",
+          "answers": ["11:15", "11.15", "1115"],
+          "points": 1,
+          "hint": "Это время начала welcome talk, а не время закрытия помещений.",
+          "explanation": "Приветственная встреча начинается в eleven fifteen — 11:15."
+        },
+        {
+          "id": "hub-q6",
+          "type": "gap",
+          "prompt": "To borrow books, bring your membership ______ to reception.",
+          "answers": ["card"],
+          "points": 1,
+          "hint": "Нужен документ участника, который можно временно получить у администратора.",
+          "explanation": "Правильное слово — card. Для получения книг нужно предъявить membership card; тем, кто её ещё не получил, предлагают временную."
+        }
+      ]
+    }
+  ]
+}

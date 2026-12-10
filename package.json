@@ -1,0 +1,12 @@
+{
+  "name": "cefr-flow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CEFR Flow — vanilla HTML, CSS and JavaScript study platform",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --bind 127.0.0.1 --directory dist",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "section": "vocabulary",
+  "words": [
+    {"id": "v-innovation", "word": "innovation", "ru": "нововведение; инновация", "uz": "yangilik; innovatsiya", "phonetic": "/ˌɪnəˈveɪʃən/", "example": "Innovation can help us use existing materials in a better way.", "level": "B2", "category": "Technology"},
+    {"id": "v-sustainable", "word": "sustainable", "ru": "устойчивый; не истощающий ресурсы", "uz": "barqaror; resurslarni tugatmaydigan", "phonetic": "/səˈsteɪnəbəl/", "example": "Repairing useful objects is one step towards a more sustainable lifestyle.", "level": "B2", "category": "Environment"},
+    {"id": "v-repair", "word": "repair", "ru": "ремонтировать; ремонт", "uz": "ta’mirlamoq; ta’mir", "phonetic": "/rɪˈpeə/", "example": "A volunteer helped me repair my desk lamp.", "level": "B1", "category": "Technology"},
+    {"id": "v-affordable", "word": "affordable", "ru": "доступный по цене", "uz": "hamyonbop; narxi qulay", "phonetic": "/əˈfɔːdəbəl/", "example": "The centre offers affordable evening courses.", "level": "B1", "category": "Community"},
+    {"id": "v-equipment", "word": "equipment", "ru": "оборудование", "uz": "jihozlar; uskunalar", "phonetic": "/ɪˈkwɪpmənt/", "example": "The workshop provides all the equipment you need.", "level": "B1", "category": "Technology"},
+    {"id": "v-replace", "word": "replace", "ru": "заменять", "uz": "almashtirmoq", "phonetic": "/rɪˈpleɪs/", "example": "It is easier to replace one broken part than to buy a new machine.", "level": "B1", "category": "Technology"},
+    {"id": "v-maintain", "word": "maintain", "ru": "поддерживать; содержать в исправности", "uz": "saqlab turmoq; soz holda saqlamoq", "phonetic": "/meɪnˈteɪn/", "example": "Simple instructions help owners maintain their equipment.", "level": "B2", "category": "Technology"},
+    {"id": "v-feedback", "word": "feedback", "ru": "обратная связь; отзыв", "uz": "fikr-mulohaza", "phonetic": "/ˈfiːdbæk/", "example": "The teacher gave me useful feedback on my essay.", "level": "B1", "category": "Education"},
+    {"id": "v-community", "word": "community", "ru": "сообщество; местные жители", "uz": "hamjamiyat; mahalliy aholi", "phonetic": "/kəˈmjuːnəti/", "example": "The garden has become a meeting place for the local community.", "level": "B1", "category": "Community"},
+    {"id": "v-volunteer", "word": "volunteer", "ru": "волонтёр; доброволец", "uz": "ko‘ngilli", "phonetic": "/ˌvɒlənˈtɪə/", "example": "A volunteer showed the visitors around the centre.", "level": "B1", "category": "Community"},
+    {"id": "v-appointment", "word": "appointment", "ru": "запись на приём; назначенная встреча", "uz": "belgilangan uchrashuv; qabul vaqti", "phonetic": "/əˈpɔɪntmənt/", "example": "Please book an appointment before bringing your radio.", "level": "B1", "category": "Community"},
+    {"id": "v-informed", "word": "informed", "ru": "осведомлённый; основанный на информации", "uz": "xabardor; ma’lumotga asoslangan", "phonetic": "/ɪnˈfɔːmd/", "example": "Reading different sources helps us make informed decisions.", "level": "B2", "category": "Education"},
+    {"id": "v-resilient", "word": "resilient", "ru": "устойчивый; способный восстанавливаться", "uz": "bardoshli; qayta tiklana oladigan", "phonetic": "/rɪˈzɪliənt/", "example": "A resilient neighbourhood can recover after difficult events.", "level": "B2", "category": "Environment"},
+    {"id": "v-evidence", "word": "evidence", "ru": "доказательства; фактические данные", "uz": "dalil; asoslovchi ma’lumotlar", "phonetic": "/ˈevɪdəns/", "example": "The team collected evidence before changing the design.", "level": "B2", "category": "Science"},
+    {"id": "v-diverse", "word": "diverse", "ru": "разнообразный", "uz": "xilma-xil; turli-tuman", "phonetic": "/daɪˈvɜːs/", "example": "The garden contains a diverse selection of plants.", "level": "B2", "category": "Environment"},
+    {"id": "v-permeable", "word": "permeable", "ru": "проницаемый; пропускающий воду", "uz": "suv o‘tkazuvchan", "phonetic": "/ˈpɜːmiəbəl/", "example": "Water can pass through the permeable surface of the path.", "level": "B2", "category": "Environment"},
+    {"id": "v-observe", "word": "observe", "ru": "наблюдать", "uz": "kuzatmoq", "phonetic": "/əbˈzɜːv/", "example": "Students observe changes in the garden each week.", "level": "B1", "category": "Science"},
+    {"id": "v-moisture", "word": "moisture", "ru": "влага; влажность", "uz": "namlik", "phonetic": "/ˈmɔɪstʃə/", "example": "The researcher measured the moisture in the soil.", "level": "B2", "category": "Science"},
+    {"id": "v-proposal", "word": "proposal", "ru": "предложение; проект", "uz": "taklif; loyiha", "phonetic": "/prəˈpəʊzəl/", "example": "Residents discussed the proposal at a public meeting.", "level": "B2", "category": "Community"},
+    {"id": "v-maintenance", "word": "maintenance", "ru": "техническое обслуживание; уход", "uz": "texnik xizmat; parvarish", "phonetic": "/ˈmeɪntənəns/", "example": "Regular maintenance keeps the garden safe and welcoming.", "level": "B2", "category": "Environment"},
+    {"id": "v-adapt", "word": "adapt", "ru": "адаптировать; приспосабливаться", "uz": "moslashtirmoq; moslashmoq", "phonetic": "/əˈdæpt/", "example": "Teachers can adapt a task to different learning needs.", "level": "B2", "category": "Education"},
+    {"id": "v-temporarily", "word": "temporarily", "ru": "временно", "uz": "vaqtincha", "phonetic": "/ˈtempərərəli/", "example": "The lower path is temporarily closed after heavy rain.", "level": "B2", "category": "Environment"},
+    {"id": "v-reduce", "word": "reduce", "ru": "уменьшать; сокращать", "uz": "kamaytirmoq; qisqartirmoq", "phonetic": "/rɪˈdjuːs/", "example": "Repairing objects can reduce the amount we throw away.", "level": "B1", "category": "Environment"},
+    {"id": "v-approach", "word": "approach", "ru": "подход; способ решения", "uz": "yondashuv; usul", "phonetic": "/əˈprəʊtʃ/", "example": "A flexible approach can make learning more effective.", "level": "B2", "category": "Education"}
+  ]
+}

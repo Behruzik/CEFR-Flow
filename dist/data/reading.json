@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "section": "reading",
+  "tests": [
+    {
+      "id": "reading-repair-cafe-01",
+      "title": "A second life for everyday things",
+      "description": "Как небольшая мастерская меняет отношение жителей к технике и привычке покупать новое.",
+      "level": "B1",
+      "category": "Technology",
+      "tags": ["Technology", "Sustainability", "Community"],
+      "durationMinutes": 15,
+      "questionTypes": ["mcq", "tfng", "gap", "matching"],
+      "instructions": "Read the article and answer six questions. For True / False / Not Given, use only information in the text. For the gap, write ONE WORD. For the matching question, choose the correct person.",
+      "passage": [
+        "Every Saturday, the old library in the fictional town of Bellford becomes a repair café. Residents bring broken lamps, radios and kitchen equipment. Volunteers help them find the problem and, when possible, repair the item together. There is no charge for the volunteers' time, although visitors pay for any new parts they need. The café does not repair phones because the team has not yet found a volunteer with the necessary skills.",
+        "The project began when Maya, a design student, noticed how many useful objects her neighbours threw away. She asked the library for a room and invited two retired engineers to help. At first, only five people came. Now the team asks visitors to book an appointment because the room is often full. For Maya, innovation does not always mean inventing a new product. It can also mean finding a better way to use what already exists.",
+        "Omar, one of the engineers, teaches visitors simple repair skills. He never promises that every object can be saved. Some parts are impossible to replace, and safety always comes first. However, he believes that watching a repair helps people make more informed choices when they next buy something. A product with replaceable parts may be easier to maintain, even if it costs more at first.",
+        "Leila keeps a record of the items that arrive and the results of each appointment. She also organises a table where visitors can exchange unused tools. Last month, she introduced a short feedback form. Several visitors said they valued meeting their neighbours as much as repairing their possessions. The organisers hope to offer evening sessions next year, but they have not decided how often these will run. Their immediate goal is to recruit more volunteers so that the Saturday café remains useful, affordable and welcoming. They see the project as one small step towards a more sustainable community."
+      ],
+      "glossary": ["v-innovation", "v-sustainable", "v-repair", "v-affordable", "v-equipment", "v-replace", "v-maintain", "v-feedback", "v-community", "v-volunteer", "v-appointment", "v-informed"],
+      "questions": [
+        {
+          "id": "repair-q1",
+          "type": "mcq",
+          "prompt": "What is the main purpose of the repair café?",
+          "options": [
+            {"id": "a", "label": "To sell the latest electronic products"},
+            {"id": "b", "label": "To help residents repair items and learn useful skills"},
+            {"id": "c", "label": "To collect old books for the library"},
+            {"id": "d", "label": "To train professional phone engineers"}
+          ],
+          "answers": ["b"],
+          "points": 1,
+          "hint": "Обратите внимание на цель проекта в первом абзаце и работу Омара в третьем.",
+          "explanation": "В первом абзаце волонтёры помогают жителям найти неисправность и вместе отремонтировать вещь. Омар также обучает простым навыкам ремонта."
+        },
+        {
+          "id": "repair-q2",
+          "type": "tfng",
+          "prompt": "Visitors may need to pay for replacement parts.",
+          "answers": ["true"],
+          "points": 1,
+          "hint": "Найдите в первом абзаце разницу между оплатой работы и оплатой деталей.",
+          "explanation": "Верно: работа волонтёров бесплатна, однако посетители оплачивают необходимые новые детали — visitors pay for any new parts they need."
+        },
+        {
+          "id": "repair-q3",
+          "type": "tfng",
+          "prompt": "The café currently repairs mobile phones.",
+          "answers": ["false"],
+          "points": 1,
+          "hint": "В конце первого абзаца прямо говорится о телефонах.",
+          "explanation": "Неверно: в тексте прямо сказано, что кафе пока не ремонтирует телефоны, поскольку подходящего специалиста ещё не нашли."
+        },
+        {
+          "id": "repair-q4",
+          "type": "tfng",
+          "prompt": "The evening sessions will take place twice a month.",
+          "answers": ["not-given"],
+          "points": 1,
+          "hint": "Проверьте, указана ли уже частота будущих вечерних встреч.",
+          "explanation": "Не сказано: организаторы надеются проводить вечерние занятия, но ещё не решили, как часто. Частота дважды в месяц не подтверждается и не опровергается."
+        },
+        {
+          "id": "repair-q5",
+          "type": "gap",
+          "prompt": "Visitors are now asked to book an ______ before coming to the café.",
+          "answers": ["appointment"],
+          "points": 1,
+          "hint": "Нужное существительное находится во втором абзаце после book an.",
+          "explanation": "Правильное слово — appointment. Во втором абзаце говорится, что из-за заполненного помещения команда просит заранее записываться."
+        },
+        {
+          "id": "repair-q6",
+          "type": "matching",
+          "prompt": "Match the responsibility to the person: recording the outcome of repairs and collecting visitors' comments.",
+          "options": [
+            {"id": "maya", "label": "Maya"},
+            {"id": "omar", "label": "Omar"},
+            {"id": "leila", "label": "Leila"}
+          ],
+          "answers": ["leila"],
+          "points": 1,
+          "hint": "Сопоставьте keeps a record и feedback form с именем в последнем абзаце.",
+          "explanation": "Это Leila: она ведёт учёт вещей и результатов ремонта, а также ввела форму обратной связи."
+        }
+      ]
+    },
+    {
+      "id": "reading-river-garden-02",
+      "title": "Room for the river",
+      "description": "Городской сад у реки: решения на основе наблюдений, устойчивость и участие жителей.",
+      "level": "B2",
+      "category": "Environment",
+      "tags": ["Environment", "Science", "Urban life"],
+      "durationMinutes": 18,
+      "questionTypes": ["mcq", "tfng", "gap", "matching"],
+      "instructions": "Read the article and answer six questions. Distinguish between information that is contradicted and information that is not provided. Complete the gap with ONE WORD from the text.",
+      "passage": [
+        "In the fictional city of Northbank, a riverside car park has become an experimental public garden. The project followed several winters in which heavy rainfall made the surrounding streets difficult to use. Instead of proposing a higher concrete wall, the planning team suggested leaving more space for water. The garden contains shallow planted areas designed to hold rain temporarily, while raised paths allow visitors to walk through it in ordinary wet weather.",
+        "Landscape designer Elena argued that a resilient neighbourhood needs more than a single protective structure. Her plan combines several features: permeable paths, a diverse selection of plants and open ground beside the river. These features are intended to work together. She also warned that the garden would not eliminate every flood risk. During a serious flood, some paths may close, and residents must still follow the city's safety instructions.",
+        "Before construction began, researcher Daniel invited local volunteers to observe how water moved across the old car park. They marked puddles after storms and photographed the same locations every week. This evidence helped the team decide where to place the lowest planting areas. Daniel continues to measure soil moisture at six points. He says it is too early to claim that the project has reduced flooding across the whole neighbourhood; several seasons of observations are needed.",
+        "Not everyone initially welcomed the proposal. Some shop owners worried that removing parking spaces would reduce the number of customers. In response, community organiser Aisha arranged meetings between traders, residents and the planning team. The final design included a loading area on a nearby street and clearer signs to an existing car park. The report does not state whether shop sales have changed since the garden opened.",
+        "The garden now hosts school visits and small outdoor workshops. Its supporters value the opportunity to learn from a visible experiment, including its limitations. Rather than treating the design as a finished solution, the team plans to adapt it as new observations become available. The project's success will therefore depend both on careful maintenance and on the willingness to review earlier decisions."
+      ],
+      "glossary": ["v-resilient", "v-evidence", "v-diverse", "v-permeable", "v-observe", "v-moisture", "v-proposal", "v-maintenance", "v-adapt", "v-temporarily", "v-reduce", "v-approach"],
+      "questions": [
+        {
+          "id": "river-q1",
+          "type": "mcq",
+          "prompt": "Which statement best describes the team's approach to the garden?",
+          "options": [
+            {"id": "a", "label": "It is a permanent solution that requires no further changes."},
+            {"id": "b", "label": "It is an experiment that will be reviewed as evidence develops."},
+            {"id": "c", "label": "It is mainly intended to increase the number of parking spaces."},
+            {"id": "d", "label": "It replaces the city's flood safety instructions."}
+          ],
+          "answers": ["b"],
+          "points": 1,
+          "hint": "Последний абзац объясняет, как команда собирается обращаться с результатами наблюдений.",
+          "explanation": "Ответ b: команда рассматривает сад как видимый эксперимент, признаёт ограничения и намерена менять проект по мере появления новых наблюдений."
+        },
+        {
+          "id": "river-q2",
+          "type": "tfng",
+          "prompt": "Local volunteers collected observations before the garden was built.",
+          "answers": ["true"],
+          "points": 1,
+          "hint": "Найдите временное указание Before construction began.",
+          "explanation": "Верно: до строительства волонтёры отмечали лужи после дождя и еженедельно фотографировали одни и те же места."
+        },
+        {
+          "id": "river-q3",
+          "type": "tfng",
+          "prompt": "Elena believes the garden will remove every risk of flooding.",
+          "answers": ["false"],
+          "points": 1,
+          "hint": "Проверьте оговорку Элены во втором абзаце.",
+          "explanation": "Неверно: Элена прямо предупреждала, что сад не устранит все риски наводнения — would not eliminate every flood risk."
+        },
+        {
+          "id": "river-q4",
+          "type": "tfng",
+          "prompt": "The local shops have sold more goods since the garden opened.",
+          "answers": ["not-given"],
+          "points": 1,
+          "hint": "Опасения владельцев магазинов и реальные результаты продаж — разные сведения.",
+          "explanation": "Не сказано: текст описывает опасения торговцев, но отдельно указывает, что изменения продаж после открытия сада в отчёте не приведены."
+        },
+        {
+          "id": "river-q5",
+          "type": "gap",
+          "prompt": "Daniel measures soil ______ at six different points.",
+          "answers": ["moisture"],
+          "points": 1,
+          "hint": "Найдите название измеряемого свойства почвы в третьем абзаце.",
+          "explanation": "Правильное слово — moisture: Дэниел измеряет влажность почвы в шести точках."
+        },
+        {
+          "id": "river-q6",
+          "type": "matching",
+          "prompt": "Match the contribution to the person: bringing local business owners and the planning team together.",
+          "options": [
+            {"id": "elena", "label": "Elena"},
+            {"id": "daniel", "label": "Daniel"},
+            {"id": "aisha", "label": "Aisha"}
+          ],
+          "answers": ["aisha"],
+          "points": 1,
+          "hint": "Ищите человека, который arranged meetings.",
+          "explanation": "Это Aisha: она организовала встречи торговцев, жителей и команды планирования, чтобы обсудить опасения по поводу парковки."
+        }
+      ]
+    }
+  ]
+}

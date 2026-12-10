@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "section": "writing",
+  "tests": [
+    {
+      "id": "writing-community-letter-01",
+      "title": "A better place to study",
+      "description": "Напишите вежливое письмо координатору учебного центра с предложением улучшений.",
+      "level": "B1",
+      "category": "Letters/Essays",
+      "tags": ["Letters/Essays", "Education", "Formal letter"],
+      "durationMinutes": 25,
+      "questionTypes": ["letter"],
+      "instructions": "Write a polite letter of 140–180 words. Cover all three points and organise your response into clear paragraphs. You do not need to include a postal address.",
+      "prompt": "You regularly attend evening classes at a local learning centre. The study room is often noisy, and there are not enough desk lamps. Write a letter to the centre coordinator. Describe the problems, explain how they affect your studies, and suggest two practical improvements.",
+      "minimumWords": 140,
+      "maximumWords": 180,
+      "taskPoints": [
+        "Describe the noise and lighting problems in the study room.",
+        "Explain their effect on your evening studies.",
+        "Suggest two practical improvements and end politely."
+      ],
+      "keywords": ["study", "room", "noise", "noisy", "quiet", "lamp", "lighting", "light", "suggest", "improve"],
+      "structure": [
+        "Greeting: Dear Centre Coordinator,",
+        "Paragraph 1: Explain why you are writing and briefly introduce yourself.",
+        "Paragraph 2: Describe the two problems and their effect on your work.",
+        "Paragraph 3: Suggest two realistic improvements and explain their benefits.",
+        "Closing: Thank the reader and use a polite sign-off."
+      ],
+      "sampleAnswer": "Dear Centre Coordinator,\n\nI attend English classes at your centre three evenings a week. I enjoy the lessons, but I would like to suggest some improvements to the study room.\n\nThe room is often noisy because students use it for group conversations as well as individual work. As a result, I find it difficult to concentrate when I am reading or preparing an assignment. There are also only two desk lamps, so several desks are too dark for comfortable study in the evening.\n\nCould you introduce a quiet period between six and eight o'clock? Students who need to discuss projects could use another room during those hours. I would also suggest adding a small lamp to each desk. These changes would help us work more comfortably and make better use of our time before class.\n\nThank you for considering these suggestions. I would be happy to discuss them with you at a convenient time.\n\nYours faithfully,\nAlex Karimov",
+      "questions": []
+    },
+    {
+      "id": "writing-online-learning-02",
+      "title": "Learning beyond the classroom",
+      "description": "Аргументированное эссе о сочетании онлайн-занятий и очного обучения.",
+      "level": "B2",
+      "category": "Letters/Essays",
+      "tags": ["Letters/Essays", "Technology", "Education", "Opinion essay"],
+      "durationMinutes": 40,
+      "questionTypes": ["essay"],
+      "instructions": "Write an essay of 220–280 words. Present a clear opinion, discuss both options, and support your ideas with reasons or examples. Finish with a conclusion that follows from your argument.",
+      "prompt": "Some students believe that online courses should replace classroom lessons. Others think that face-to-face teaching remains essential. Discuss both views and give your own opinion about the best approach to learning.",
+      "minimumWords": 220,
+      "maximumWords": 280,
+      "taskPoints": [
+        "Explain at least one benefit of online learning, with a reason or example.",
+        "Explain at least one benefit of face-to-face teaching, with a reason or example.",
+        "State your own position and develop a conclusion consistent with it."
+      ],
+      "keywords": ["online", "classroom", "learning", "students", "teacher", "flexible", "feedback", "discussion", "access", "education"],
+      "structure": [
+        "Introduction: Paraphrase the question and make your position clear.",
+        "Body paragraph 1: Explain the advantages of online courses with a concrete example.",
+        "Body paragraph 2: Explain what classroom learning offers and consider a limitation.",
+        "Body paragraph 3, if useful: Explain how your preferred approach addresses these needs.",
+        "Conclusion: Summarise your judgement without introducing an unrelated idea."
+      ],
+      "sampleAnswer": "Online courses have made it possible to study in many different places and at different times. Although this flexibility is valuable, I believe that a combination of online and classroom learning is usually more useful than replacing lessons entirely.\n\nOn the one hand, online learning can remove practical barriers. A student who lives far from a college can follow a course without travelling every day. Recorded explanations can also be paused and replayed, which allows learners to work at a comfortable pace. For example, someone who finds a grammar point difficult can review the explanation before attempting the next exercise. However, this freedom requires self-discipline, and some students may postpone their work without a regular timetable.\n\nOn the other hand, classroom lessons create opportunities for immediate discussion. A teacher can notice confusion, ask a follow-up question and adapt an explanation. Students can also learn from one another's ideas. This is especially helpful when they are practising a language, because communication involves responding to unexpected questions rather than simply completing exercises alone. Nevertheless, attending every lesson in person may be difficult for learners with work or family responsibilities.\n\nIn my view, the two approaches should support each other. Students could study explanations online and then use classroom time for discussion, collaborative tasks and individual feedback. Teachers would need to make sure that everyone could access the online materials.\n\nIn conclusion, neither method meets every learner's needs by itself. A carefully organised combination offers flexibility while preserving the personal interaction that helps students stay engaged.",
+      "questions": []
+    }
+  ]
+}
